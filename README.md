@@ -1,17 +1,11 @@
 # Banking-Project-Loan-MicroService
 
-# Banking Project – Loan Microservice
-
 ## 📌 Project Overview
 
 Loan Microservice is a core component of an **Enterprise Banking Management Platform** developed using Spring Boot and Microservices Architecture.
-
 It is responsible for managing the complete loan lifecycle, including loan applications, loan details management, loan approval, rejection, EMI calculations, and loan status tracking.
-
 The service provides RESTful APIs for managing loan-related operations and uses MySQL for persistent data storage.
-
 Apache Kafka is integrated to enable asynchronous, event-driven communication with other microservices, particularly Notification Service and Audit Service.
-
 The application follows a layered architecture using Spring Boot, Spring Data JPA, Hibernate, MySQL, Apache Kafka, DTOs, validation, and centralized exception handling.
 
 ## 🚀 Features
