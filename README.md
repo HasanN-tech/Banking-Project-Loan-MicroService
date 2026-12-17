@@ -9,7 +9,6 @@ Apache Kafka is integrated to enable asynchronous, event-driven communication wi
 The application follows a layered architecture using Spring Boot, Spring Data JPA, Hibernate, MySQL, Apache Kafka, DTOs, validation, and centralized exception handling.
 
 ## 🚀 Features
-
 - Apply for different types of loans.
 - Retrieve loan details using Loan ID.
 - Retrieve all loan applications.
@@ -31,7 +30,6 @@ The application follows a layered architecture using Spring Boot, Spring Data JP
 - Integration with Notification and Audit Services.
 
 ## 🛠️ Technologies Used
-
 | Technology | Purpose |
 |---|---|
 | Java | Programming Language |
@@ -50,10 +48,8 @@ The application follows a layered architecture using Spring Boot, Spring Data JP
 | Git & GitHub | Version Control |
 
 ## 🏗️ Project Architecture
-
 The application follows a layered architecture with Kafka-based asynchronous communication.
 
-```text
              Loan Microservice
                      |
                      v
@@ -83,11 +79,9 @@ The application follows a layered architecture with Kafka-based asynchronous com
               v              v
        Notification       Audit
          Service          Service
-```
 
 ## 📂 Package Structure
 
-```text
 com.hasan
     |
     |-- controller
@@ -101,17 +95,13 @@ com.hasan
     |-- producer
     |-- consumer
     |-- LoanServiceApplication.java
-```
 
 *Note: Adjust the package structure according to your actual implementation.*
 
 ## 🗄️ Database Configuration
-
 The application uses MySQL as its primary relational database for storing loan application and loan-related information.
-
 Configure the following properties in `application.properties`:
 
-```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/loan_db
 spring.datasource.username=root
 spring.datasource.password=YOUR_PASSWORD
@@ -119,17 +109,14 @@ spring.datasource.password=YOUR_PASSWORD
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.format_sql=true
-```
 
 **Note:** Replace the database name, username, and password according to your local configuration.
 
 ## 📨 Apache Kafka Integration
-
 Apache Kafka is integrated to support asynchronous communication between Loan Service and other banking microservices.
 
 ### Kafka Event Flow
 
-```text
               Loan Service
                    |
                    v
@@ -150,12 +137,9 @@ Apache Kafka is integrated to support asynchronous communication between Loan Se
              v            v
        Loan Status     Audit Log
        Notification    Recording
-```
 
 ### Loan Events
-
 Examples of loan-related events:
-
 - LOAN_APPLIED
 - LOAN_APPROVED
 - LOAN_REJECTED
@@ -165,33 +149,22 @@ Examples of loan-related events:
 *The actual events depend on the event types implemented in the application.*
 
 ## 💰 EMI Calculation
-
 The service can calculate the monthly EMI based on the principal amount, annual interest rate, and loan tenure.
-
 EMI Formula:
-
 EMI = P × R × (1 + R)^N / ((1 + R)^N - 1)
-
 Where:
-
 - P = Principal Loan Amount
 - R = Monthly Interest Rate
 - N = Loan Tenure in Months
 
 Example:
-
-```text
 Loan Amount    : ₹5,00,000
 Annual Interest: 10%
 Loan Tenure    : 60 Months
-
 Monthly EMI    : Approximately ₹10,624
-```
 
 ## ⚙️ Prerequisites
-
 Before running the application, ensure the following are installed:
-
 - JDK 17 or above
 - Maven
 - MySQL Server
@@ -200,53 +173,31 @@ Before running the application, ensure the following are installed:
 - Postman (for API testing)
 
 ## ▶️ How to Run the Project
-
 ### Step 1: Clone the Repository
-
-```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
-```
 
 ### Step 2: Navigate to the Project Directory
-
-```bash
 cd Banking-Project-Loan-MicroService
-```
 
 ### Step 3: Create the MySQL Database
-
-```sql
 CREATE DATABASE loan_db;
-```
 
 ### Step 4: Configure Database Credentials
-
 Update your database URL, username, and password in `application.properties`.
 
 ### Step 5: Configure Apache Kafka
-
 Ensure your Kafka broker is running and configure the bootstrap server:
-
-```properties
 spring.kafka.bootstrap-servers=localhost:9092
-```
 
 ### Step 6: Build the Application
-
-```bash
 mvn clean install
-```
 
 ### Step 7: Run the Application
-
-```bash
 mvn spring-boot:run
-```
 
 The Loan Microservice will start on the configured application port.
 
 ## 🔗 API Functionalities
-
 | HTTP Method | Functionality |
 |---|---|
 | POST | Apply for Loan |
@@ -263,11 +214,8 @@ The Loan Microservice will start on the configured application port.
 *Note: Update the endpoint paths according to your actual controller mappings.*
 
 ## 🧪 API Testing
-
 All REST APIs can be tested using Postman.
-
 Test the following scenarios:
-
 - Submitting a new loan application.
 - Retrieving loan details using Loan ID.
 - Retrieving loans based on Customer ID.
@@ -282,11 +230,8 @@ Test the following scenarios:
 - Verifying notification and audit event consumption.
 
 ## ⚠️ Exception Handling
-
 The application implements centralized exception handling to manage loan-related errors consistently.
-
 Examples:
-
 - LoanNotFoundException
 - InvalidLoanApplicationException
 - LoanApprovalException
@@ -296,9 +241,7 @@ Examples:
 - GlobalExceptionHandler
 
 ## 🎯 Learning Outcomes
-
 Through this project, I gained practical experience in:
-
 - Developing banking microservices using Spring Boot.
 - Implementing loan application management.
 - Developing loan approval and rejection workflows.
@@ -314,13 +257,7 @@ Through this project, I gained practical experience in:
 - Managing source code using Git and GitHub.
 
 ## 👨‍💻 Developer
-
 **Mohd Hasan**
-
 Java Backend Developer | Spring Boot | Microservices | MySQL | Apache Kafka
-
-GitHub: [Your GitHub Profile](https://github.com/)
-
----
 
 ⭐ If you find this project useful, feel free to star the repository!
