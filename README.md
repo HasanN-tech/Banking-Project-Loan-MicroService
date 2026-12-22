@@ -1,5 +1,5 @@
 # Banking-Project-Loan-MicroService
-
+ 
 ## 📌 Project Overview
 Loan Microservice is a core component of an **Enterprise Banking Management Platform** developed using Spring Boot and Microservices Architecture.
 It is responsible for managing the complete loan lifecycle, including loan applications, loan details management, loan approval, rejection, EMI calculations, and loan status tracking.
