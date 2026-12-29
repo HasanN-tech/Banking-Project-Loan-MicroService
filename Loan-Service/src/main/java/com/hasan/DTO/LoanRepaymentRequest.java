@@ -1,7 +1,6 @@
 package com.hasan.DTO;
 
 import java.math.BigDecimal;
-
 import jakarta.validation.constraints.NotNull;
 import lombok.Data;
 
