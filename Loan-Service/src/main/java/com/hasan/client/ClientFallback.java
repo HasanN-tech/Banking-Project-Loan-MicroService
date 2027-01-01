@@ -4,7 +4,6 @@ import java.math.BigDecimal;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Component;
-
 import com.hasan.DTO.AccountValidationResponse;
 import com.hasan.DTO.BalanceUpdateRequest;
 import com.hasan.DTO.CustomerResponse;
